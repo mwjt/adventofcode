@@ -1,5 +1,3 @@
-from pathlib import Path
-
 ids: dict[int, int] = {}
 
 file_path = "data/01.txt"
