@@ -1,5 +1,4 @@
 from pathlib import Path
-from itertools import islice
 
 ids: dict[int, int] = {}
 
